@@ -1,0 +1,8 @@
+FROM debian:bookworm-slim
+
+RUN apt-get update && apt-get install -y curl tar xz-utils wget git jq binutils \
+    && git config --global init.defaultBranch main \
+    && curl -fsSL https://cli.moonbitlang.com/install/unix.sh | bash
+
+# Add Moonbit binary path to the global PATH
+ENV PATH="/root/.moon/bin:$PATH"

@@ -1,0 +1,32 @@
+pandas==2.2.3
+llama-index==0.12.28
+litellm==1.65.4.post1
+vllm==0.8.3
+dspy==2.6.13
+langchain-community==0.3.21
+nltk==3.9.1
+langchain-openai
+fire==0.7.0
+faiss-gpu==1.7.2
+
+
+# Multipl-E requirements
+aiohttp
+numpy
+tqdm
+pytest
+datasets
+torch
+transformers
+
+# Mining requirements
+requests==2.32.4
+beautifulsoup4==4.13.4
+markdownify==1.1.0
+playwright==1.52.0
+GitPython==3.1.44
+pytz==2025.2
+tree-sitter==0.21.0
+
+# Training
+peft==0.15.2

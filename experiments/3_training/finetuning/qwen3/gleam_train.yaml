@@ -1,0 +1,42 @@
+### model
+model_name_or_path: Qwen/Qwen3-32B
+
+### dataset
+dataset_dir: data
+dataset: gleam_dataset
+cutoff_len: 4096
+overwrite_cache: true
+preprocessing_num_workers: 16
+template: qwen
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+use_rslora: false
+use_dora: false
+
+### train params
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+num_train_epochs: 5.0
+warmup_ratio: 0.1
+learning_rate: 5.0e-5
+lr_scheduler_type: cosine
+max_grad_norm: 1.0
+packing: false
+bf16: true
+fp16: false
+ddp_timeout: 180000000
+output_dir: qwen3_finetuned_checkpoints_gleam
+save_strategy: epoch
+save_total_limit: 100
+overwrite_output_dir: true
+logging_strategy: steps
+logging_steps: 5
+plot_loss: true
+flash_attn: fa2
