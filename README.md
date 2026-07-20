@@ -7,6 +7,17 @@
     Replication package of the paper
 </div>
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2606.16827">
+    <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="arXiv">
+  </a>
+  <a href="https://ieeexplore.ieee.org/abstract/document/11563597">
+    <img src="https://img.shields.io/badge/IEEE%20TSE-2026-blue.svg" alt="TSE">
+  <a href="https://huggingface.co/collections/Devy1/no-resource-benchmarks">
+    <img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow.svg" alt="Hugging Face">
+  </a>
+</p>
+
 
 
 <!-- TABLE OF CONTENTS -->
@@ -32,10 +43,9 @@
     </li>
     <li><a href="#datasets-and-materials">Datasets and materials</a></li>
     <li><a href="#replication">Replication</a></li>
+    <li><a href="#citation">Citation</a></li>
   </ol>
 </details>
-
-
 
 <!-- Introduction -->
 ## Introduction
@@ -209,6 +219,20 @@ For the RAG strategy, we use two additional prompts:
 - **Documents summarization prompt**: this prompt is used to summarize the retrieved documentation snippets.
 
 All prompts used in this paper are available in the `extra/prompts` directory from the Zenodo repository under the names `default_system_prompt.txt` (the adapted Reflexion system prompt), `rag_system_prompt.txt` (used for the RAG strategy), `retrieval_prompt.txt` (used to generate the retrieval queries), `document_summarization_prompt.txt` (used to summarize the retrieved documentation snippets), and `manual_summarization_prompt.txt` (used to generate the language-specific manuals for the static prompting strategy).
+
+
+### Citation
+You can cite our paper as follows:
+
+```bibtex
+@article{giagnorio2026noresource,
+  title={No Resource, No Benchmarks, No Problem? Evaluating and Improving LLMs for Code Generation in No-Resource Languages},
+  author={Giagnorio, Alessandro and Martin-Lopez, Alberto and Bavota, Gabriele},
+  journal={IEEE Transactions on Software Engineering},
+  year={2026},
+  publisher={IEEE}
+}
+```
 
 ### References
 
